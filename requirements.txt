@@ -1,0 +1,12 @@
+tensorflow
+numpy
+pandas
+scikit-learn
+opencv-python
+matplotlib
+seaborn
+pillow
+tqdm
+pyyaml
+openpyxl
+

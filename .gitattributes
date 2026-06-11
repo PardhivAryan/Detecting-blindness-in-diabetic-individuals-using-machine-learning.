@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.tif binary
+*.tiff binary
+*.zip binary
+*.keras binary
+*.h5 binary
+*.tflite binary
+*.db binary
+
+notebooks/*.ipynb linguist-documentation

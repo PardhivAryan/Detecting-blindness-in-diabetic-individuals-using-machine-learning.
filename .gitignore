@@ -1,0 +1,75 @@
+# macOS and editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and extracted images
+Datasets/
+datasets/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Trained model and deployment artifacts
+models/*
+!models/.gitkeep
+!models/labels.txt
+*.keras
+*.h5
+*.hdf5
+*.tflite
+*.ckpt
+*.pb
+*.onnx
+*.pt
+*.pth
+
+# Archives and compressed dataset exports
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Local databases and runtime state
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/

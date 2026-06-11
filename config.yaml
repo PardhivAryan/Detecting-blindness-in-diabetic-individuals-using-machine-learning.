@@ -1,0 +1,37 @@
+dataset:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  image_dir: "data/processed/images"
+  labels_csv: "data/processed/labels.csv"
+  target_counts:
+    eyepacs: 2350
+    aptos2019: 800
+    idrid: 350
+
+training:
+  image_size: 224
+  batch_size: 32
+  epochs_top: 10
+  epochs_finetune: 15
+  learning_rate_top: 0.0001
+  learning_rate_finetune: 0.00001
+  random_seed: 42
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  use_clahe: false
+  use_circular_crop: true
+
+paths:
+  best_model: "models/dr_resnet50_best.keras"
+  final_model: "models/dr_resnet50_final.keras"
+  tflite_model: "models/dr_resnet50.tflite"
+  quantized_tflite_model: "models/dr_resnet50_quantized.tflite"
+
+classes:
+  0: "No DR"
+  1: "Mild DR"
+  2: "Moderate DR"
+  3: "Severe DR"
+  4: "Proliferative DR"
+

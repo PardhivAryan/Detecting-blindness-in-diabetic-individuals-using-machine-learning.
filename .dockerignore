@@ -1,0 +1,38 @@
+.DS_Store
+.git
+.github
+.gitignore
+.gitattributes
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+
+# Large local datasets are mounted/used outside the app container.
+Datasets/
+datasets/
+data/raw/
+data/processed/
+data/processed/images/
+
+# Local model binaries and runtime outputs are mounted with docker-compose.
+models/*.keras
+models/*.h5
+models/*.hdf5
+models/*.tflite
+models/*.ckpt
+models/*.pb
+models/*.onnx
+models/*.pt
+models/*.pth
+outputs/
+
+# Local notebook/runtime cache.
+.ipynb_checkpoints/
+*.log
+*.db
+*.sqlite
+*.sqlite3
